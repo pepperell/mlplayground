@@ -1,0 +1,23 @@
+# Virtual environment (per machine — recreate from requirements.txt)
+.venv/
+
+# Experiment outputs (configs, metrics, checkpoints, TensorBoard events)
+runs/
+
+# Downloaded datasets
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
